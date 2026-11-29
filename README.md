@@ -7,9 +7,7 @@ JointSense is a wearable-assisted knee osteoarthritis (OA) screening project des
 > **Project status:** Academic prototype. JointSense is a screening-support concept, not a medical diagnostic device. Its outputs must not replace assessment by a qualified healthcare professional.
 
 <p align="center">
-  <a href="https://joint-sense.vercel.app/"><strong>Live Demo</strong></a>
-  ·
-  <a href="https://github.com/chaostestapp-coder/JointSense"><strong>Source Code</strong></a>
+  <a href="https://drive.google.com/file/d/1pixW5GzoE8ukbymd9z3AiuPNtW1hwDhU/view?usp=drive_link"><strong>Live Demo</strong></a>
 </p>
 
 ---
@@ -21,7 +19,6 @@ JointSense is a wearable-assisted knee osteoarthritis (OA) screening project des
 - [How It Works](#how-it-works)
 - [Project Architecture](#project-architecture)
 - [Technology Stack](#technology-stack)
-- [Repository Structure](#repository-structure)
 - [Getting Started](#getting-started)
 - [Firebase Configuration](#firebase-configuration)
 - [ESP32 and Wearable Hardware](#esp32-and-wearable-hardware)
@@ -114,28 +111,10 @@ The pitch deck also describes a BLE-connected Android application with native on
 | Linting & Tests | `oxlint`, Node.js built-in test runner (`node --test`) |
 | Hardware | ESP32-based wearable prototypes (dual MPU6050s, 4× FSRs, piezoelectric sensor) |
 
-## Repository Structure
+## Screenshots
+<img width="1366" height="768" alt="2026-11-28_04-18-11" src="https://github.com/user-attachments/assets/12a2515c-7c56-48f1-bf05-c313382697c2" />
 
-```text
-JointSense/
-├── app/                              # React + Vite web application
-│   ├── src/
-│   │   ├── app/                      # App router and global styles
-│   │   ├── components/               # Common UI, layout shell, patient modals, screening charts
-│   │   ├── config/                   # Firebase & API client configuration
-│   │   ├── context/                  # Auth and language contexts
-│   │   ├── pages/                    # Dashboard, Patients, Screening, Result, Settings, Login
-│   │   ├── services/
-│   │   │   ├── ml/                   # oaModel.js and 7-feature screeningFeatureExtractor.js
-│   │   │   └── transports/           # Knee sleeve & smart insole RTDB transports and schemas
-│   │   └── utils/                    # Formatters, translations, speech helper
-│   ├── tests/                        # Unit tests for transports, OA model, and PDF generation
-│   ├── firestore.rules               # Firestore security rules
-│   └── storage.rules                 # Firebase Storage security rules
-└── esp32/                            # ESP32 firmware sketches
-    ├── KneeSleeve.ino                # Knee sleeve ESP32 sketch
-    └── Shoe.ino                      # Smart insole ESP32 sketch
-```
+<img width="1366" height="768" alt="2026-11-28_04-19-41" src="https://github.com/user-attachments/assets/1777562e-25e8-4734-a0cd-202bc41d11e3" />
 
 ---
 
@@ -271,7 +250,7 @@ Do not use real patient-identifiable information in public demonstrations.
 - **Project presentation:** `docs/JointSense_Pitch_Deck.pptx`
 - **Live demo:** [joint-sense.vercel.app](https://joint-sense.vercel.app/)
 - **Source code:** [GitHub repository](https://github.com/chaostestapp-coder/JointSense)
-- **Demo video:** `[Add YouTube / Drive link]`
+- **Demo video:** [Drive link](https://drive.google.com/file/d/1pixW5GzoE8ukbymd9z3AiuPNtW1hwDhU/view?usp=drive_link)
 
 ## Credits and References
 
